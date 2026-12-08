@@ -5,19 +5,11 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C)
 ![Research](https://img.shields.io/badge/status-research%20prototype-6366F1)
 
-**Composable discrete dynamics · Parallel prefix scan · Dynamic routing**
-
-FlowCore is an experimental PyTorch research library for persistent-state
-neural computation. It represents time evolution as structured, associative
-transition operators, then evaluates them with a work-efficient parallel scan.
-Route, Hold and multi-port injection provide configurable dynamic behavior.
+FlowCore implements recurrent state updates in PyTorch using associative transition operators and parallel prefix scan. Its experiments study routing, holding state and multi-port input injection.
 
 ![FlowCore pipeline: encoding, injection, control, structured operators, parallel scan and readout](assets/flowcore-pipeline.svg)
 
-> **Research status — v0.15.0.** The figures below are *real recorded CI reference
-> measurements on synthetic tasks*, not fabricated projections. They do not
-> establish AGI capabilities, generic sequence-model superiority, GPU speedups,
-> or effectiveness on natural-language/vision tasks.
+> v0.15.0: results below are CI measurements on synthetic tasks. GPU speed, natural-language and vision performance have not been established.
 
 ## The mathematical idea
 
