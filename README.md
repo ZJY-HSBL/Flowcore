@@ -38,6 +38,9 @@ The charts use data from [`results/ci_reference_summary.json`](results/ci_refere
 must not be treated as a single matched leaderboard. Full protocols, limitations,
 and links to the original CI runs are in [Experiment results](docs/RESULTS.md).
 
+<details>
+<summary>Earlier routing experiments (v0.5–v0.10)</summary>
+
 ### v0.5 — Can information move between physical modules?
 
 ![Target-module energy delivery by substrate in the v0.5 CI experiment](assets/v05-delivery.svg)
@@ -113,6 +116,8 @@ All **39 tests passed** on Python 3.10, 3.11 and 3.12. These measurements
 demonstrate *synthetic content-conditioned matching*, not novel semantic
 reasoning. The two views remain fixed within each training run.
 
+</details>
+
 ## Installation and quick start
 
 ```bash
@@ -160,6 +165,9 @@ python experiments/context_route_generalization.py --steps 450 --seeds 0,1,2 --m
 For **exact CI command flags** (including batch sizes, evaluation settings and
 output paths), see [`docs/RESULTS.md`](docs/RESULTS.md) and
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
+
+<details>
+<summary>Geometry and assignment experiments (v0.11–v0.14)</summary>
 
 ## v0.11 — The unseen-view generalization boundary
 
@@ -320,6 +328,8 @@ python experiments/global_assignment_stress.py --steps 350 --seeds 0,1,2
 
 See [v0.14 report](docs/V0_14_REPORT.md) and
 [all result provenance](docs/RESULTS.md).
+
+</details>
 
 ## v0.15 — Full-graph geometry and confidence-selected routing
 
